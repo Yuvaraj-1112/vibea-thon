@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Detention Saver</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>📊 Detention Saver</h1>
+
+    <!-- Inputs -->
+    <div class="inputs">
+      <label>Subject Name</label>
+      <input type="text" id="subject">
+
+      <label>Current Attendance (%)</label>
+      <input type="number" id="attendance">
+
+      <label>Semester Start Date</label>
+      <input type="date" id="startDate">
+
+      <label>Today’s Date</label>
+      <input type="date" id="todayDate">
+
+      <label>Semester End Date</label>
+      <input type="date" id="endDate">
+    </div>
+
+    <!-- Timetable -->
+    <h3>Weekly Timetable (Periods per day)</h3>
+    <div class="timetable">
+      <input type="number" placeholder="Mon" id="mon">
+      <input type="number" placeholder="Tue" id="tue">
+      <input type="number" placeholder="Wed" id="wed">
+      <input type="number" placeholder="Thu" id="thu">
+      <input type="number" placeholder="Fri" id="fri">
+    </div>
+
+    <button onclick="calculate()">Calculate</button>
+
+    <!-- Output -->
+    <div class="output">
+      <p>Total Classes So Far: <span id="totalSoFar"></span></p>
+      <p>Total Remaining: <span id="remaining"></span></p>
+      <p>Must Attend (75%): <span id="must75"></span></p>
+      <p>Must Attend (90%): <span id="must90"></span></p>
+      <p id="bunkMeter">Safe Bunks: </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
